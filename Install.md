@@ -1,4 +1,4 @@
-# How to setup the indexed-DB?
+# How to setup the indexed-pdb?
 
 Clearly you can't use indexedDB in the node environment. But if you want to emulate the behavior in the NodeJs environment then you can use **[fake-indexeddb](https://www.npmjs.com/package/fake-indexeddb)**
 
